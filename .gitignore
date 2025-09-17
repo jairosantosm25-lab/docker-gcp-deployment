@@ -1,0 +1,15 @@
+﻿# Archivos de Docker
+*.log
+*.pid
+*.sock
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+
+# Otros
+.env
